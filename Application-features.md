@@ -1,4 +1,4 @@
-|User is able        |              Description          | 
+|User should be able        |              Description          | 
 | ---------------------|:---------------------------------:|
 | Register            |The ability to create a new account(in the entry window) with access to all products and a personal list of dishes that have been prepared from these products|
 | Login             |If the user already has an account he enters his personal login information and access the features of the program - he has access to all products and previously created dishes and can control them. If the user inputs incorrect login information, he will be informed about it and asked to enter the information again|
