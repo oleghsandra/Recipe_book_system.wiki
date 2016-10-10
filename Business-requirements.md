@@ -1,7 +1,7 @@
 # Programs business requirements 
 - The program should keep a list of all products, users and their personal dishes.
-- Users would be able to register themselves in the system or login.
-- Users would be able to edit information of any product.
+- Users should be able to register themselves in the system or login.
+- Users should be able to edit information of any product.
 - User will able to make personal dishes from the products and remove them.
 - All the information should be easy to access. If the user needs to make administrative changes, they should be able to do through the easy to use desktop interface.
 
