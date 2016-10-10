@@ -1,1 +1,0 @@
-<p>The idea of the project is to create a program that will help User make recipes from the list of available products in the database. Users can at any time review their previously created dishes and edit them according to their needs.  It will save the user time to find required products for the preparation of new dishes.<p>
