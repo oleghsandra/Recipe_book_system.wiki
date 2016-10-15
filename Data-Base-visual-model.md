@@ -1,0 +1,2 @@
+![Data Base visual model](http://res.cloudinary.com/dubbhhxmr/image/upload/v1476567627/DBDiagram_lpl8y2.png)
+[Image source](http://res.cloudinary.com/dubbhhxmr/image/upload/v1476567627/DBDiagram_lpl8y2.png)
