@@ -1,0 +1,11 @@
+How to install.
+1)Download the latest release (setup file and source code).
+2)Open source code in Visual Studio and execute from SqlQueries folder all the database scripts in the following order: CreateDB – CreateTable – CreateProcs – Insert. 
+3)Close all connections to the database from a visual studio or Sql server, depending on where you performed scripts. 
+4) Install file RecipeBookSystem.Stup of HitHab release. Select some folder to install. 
+5)Open this folder. Find the file RecipeBookSystem.UI.exe.configs  and open it with notepad:
+ ![](http://res.cloudinary.com/dubbhhxmr/image/upload/v1476612785/im1_ev6ffq.png)
+6) Change the connectionString to one that matches your database:  
+![](http://res.cloudinary.com/dubbhhxmr/image/upload/v1476612791/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8_c2bvvt.png)
+7) Change connectionString in Add.config of RecipeBookSystem.UI project of solution in Visual Studio if  you want to run the program from there.
+8) Running the program, it is advisable to leave data entry of test user(in LoginForm) who has already added a few recipes.
