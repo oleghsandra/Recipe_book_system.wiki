@@ -1,4 +1,4 @@
-How to install.
+* How to install.
 ### 1. Download the latest release (setup file and source code).
 ###  Open source code in Visual Studio and execute from SqlQueries folder all the database scripts in the following order: CreateDB – CreateTable – CreateProcs – Insert. 
  ### Close all connections to the database from a visual studio or Sql server, depending on where you performed scripts. 
