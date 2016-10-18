@@ -9,5 +9,5 @@
 ![](http://res.cloudinary.com/dubbhhxmr/image/upload/v1476612791/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8_c2bvvt.png)
 * Change connectionString in Add.config of RecipeBookSystem.UI project of solution in Visual Studio if  you want to run the program from there.
 * Running the program, it is advisable to leave data entry of test user(in LoginForm) who has already added a few recipes.
-* If you have a problem with MaterialDesign library when you start a project in Visual Studio, download a new NuGet package in UI project of solution:
+* If you have a problem with MaterialSkin library when you start a project in Visual Studio, download a new NuGet package in UI project of solution:
 ![](http://res.cloudinary.com/dubbhhxmr/image/upload/v1476819719/i14_cimgpsh_orig_bon7gu.png)
