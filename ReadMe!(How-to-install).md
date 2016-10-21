@@ -13,4 +13,4 @@
 * Do the same process with Cloudinary library in BL project:
 ![](http://res.cloudinary.com/dubbhhxmr/image/upload/v1476822965/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8_hph4hz.png)
 * Running the program, it is advisable to leave data entry of test user(in LoginForm) who has already added a few recipes.
-### Login: test@gmail.com Password: 1234
+*  Login: test@gmail.com Password: 1234
