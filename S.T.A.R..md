@@ -9,7 +9,7 @@
 * **Situation:** I use the WF, which has awful-looking standard controllers.
 * **Task:** Make a beautiful design of the program.
 * **Action:** I decided to use a Material design in me program and download needed libraries.
-* **Results:** As a result, users see beautiful form with lovely buttons
+* **Results:** As a result, users see beautiful form with lovely buttons:![](http://res.cloudinary.com/dubbhhxmr/image/upload/v1477140292/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B86_skftop.png)
 
 
 ### 3. Make filtering and sorting products in a good manner
