@@ -4,7 +4,7 @@
 * **Situation:** Storing images in the database leaded to a fast increase in its size.
 * **Task:** Prevent saving images in the database.
 * **Action:** I decided to to save in the database only links on the image in the Internet and upload images to Cloudinary cloud storage (http://cloudinary.com). I studied its API and added to the program the ability to upload images there.
-* **Results:** 
+* **Results:** The database occupies a small size.
 
 ### 2. Create beautiful design of the program
 * **Situation:** I use the WF, which has awful-looking standard controllers.
