@@ -25,3 +25,14 @@
 * **Action:** I decided to use a background worker to create and start it in a new thread.
 * **Results:** At fast Clicking on the buttons to download new products no delays in the program and images download in a separate thread.
 
+### 4. 
+* **Situation:** 
+* **Task:** 
+* **Action:** 
+* **Results:** 
+
+### 5. 
+* **Situation:** 
+* **Task:** 
+* **Action:** 
+* **Results:** 
