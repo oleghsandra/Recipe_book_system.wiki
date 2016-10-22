@@ -22,7 +22,7 @@
 * **Situation:** The program downloads the image from the cloud environment.
 * **Task:** User should be able to use program without internet connection.
 * **Action:** I decided to set default imege of products or dishes when there is no Internet connection.
-* **Results:** When there is no internet connection user sees the standard images:![](http://res.cloudinary.com/dubbhhxmr/image/upload/v1477143470/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B80_s2jg3c.png)
+* **Results:** When there is no internet connection user sees standard images:![](http://res.cloudinary.com/dubbhhxmr/image/upload/v1477143470/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B80_s2jg3c.png)
 
 ### 5. 
 * **Situation:** 
