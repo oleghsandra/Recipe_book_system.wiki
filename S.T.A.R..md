@@ -18,7 +18,7 @@
 * **Action:** I decided to write a stored procedure in the database that takes parameters for sorting and filtering products, and returns a list of sorted and filtered products:![](http://res.cloudinary.com/dubbhhxmr/image/upload/v1477140030/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B84_ehhrsz.png)
 * **Results:** Improved performance of operations.
 
-### 4. 
+### 4. What to do when there is no internet connection
 * **Situation:** 
 * **Task:** 
 * **Action:** 
