@@ -12,7 +12,7 @@
 * **Results:** As a result, users see beautiful form with lovely buttons
 
 
-### 1. Make filtering and sorting products in a good manner.
+### 3. Make filtering and sorting products in a good manner.
 * **Situation:** First, in order to sort products, I had to extract from the database list of all the products and sort or filter it in C# code.
 * **Task:** To improve performance when extracting products from the database.
 * **Action:** I decided to write a stored procedure in the database that takes parameters for sorting and filtering products, and returns a list of sorted and filtered products.
